@@ -1,0 +1,40 @@
+# Sistema / Editor
+.vscode/
+desktop.ini
+Thumbs.db
+.DS_Store
+*.tmp
+*.bak
+
+# Archivos temporales de Office y CAD (SolidWorks / Fusion)
+~$*
+
+# Software y comprimidos del fabricante
+*.gcode
+*.3mf
+*.zip
+*.zipside
+*.rar
+*.7z
+Modelos_Descargados/Servo_Parallax_360/ejemplos/propeller-c-learn/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# MATLAB
+*.asv
+*.mex*
+
+# LaTeX (para Paper/)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.synctex.gz
+*.toc
