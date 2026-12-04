@@ -1,11 +1,9 @@
 # Grippers Adaptativos y Efector — Robot de 5 Barras
 
-Proyecto desarrollado en conjunto con la plataforma del repositorio [`../Robot-5-barras/`](../Robot-5-barras/README.md): diseño, documentación, referencias y redacción de artículo para los sistemas de gripper y componentes mecánicos del robot paralelo de 5 barras.
+Proyecto desarrollado en conjunto con el repositorio principal [Robot-5-barras](https://github.com/Luna-stack133/Robot-5-barras): diseño, documentación, referencias y redacción de artículo para los sistemas de gripper y componentes mecánicos del robot paralelo de 5 barras.
 
 **Universidad Nacional de Colombia — Ingeniería Mecatrónica**  
 Autores: Luna Valentina Niebles Gil · Isaías Lazaro Charry · Roiman Cardenas Rosado
-
-> Las carpetas hermanas `../Robot-5-barras/` (repositorio GitHub) y `../formatos pae ii/` se mantienen intactas en la raíz de `PAE I/`.
 
 ## Estructura del proyecto
 

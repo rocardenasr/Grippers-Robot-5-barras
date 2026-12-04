@@ -2,7 +2,7 @@
 
 Espacio de trabajo destinado a la redacción, análisis de pruebas y preparación de figuras del artículo en curso.
 
-> **Nota:** Los artículos previos del repositorio principal se encuentran en `../../Robot-5-barras/paper1-tecnologicas/` y `../../Robot-5-barras/paper2-ingenieria-e-investigacion/`.
+> **Nota:** Los artículos previos del repositorio principal se encuentran en [paper1-tecnologicas](https://github.com/Luna-stack133/Robot-5-barras/tree/main/paper1-tecnologicas) y [paper2-ingenieria-e-investigacion](https://github.com/Luna-stack133/Robot-5-barras/tree/main/paper2-ingenieria-e-investigacion).
 
 ## Estructura sugerida
 
